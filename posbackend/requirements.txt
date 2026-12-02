@@ -46,7 +46,7 @@ passlib==1.7.4
 pillow==12.2.0
 postgrest==2.31.0
 propcache==0.5.2
-psycopg2-binary==2.9.12
+psycopg2-binary==2.9.13
 pyasn1==0.6.3
 pyasn1_modules==0.4.2
 pycparser==3.0
